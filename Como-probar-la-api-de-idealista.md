@@ -55,3 +55,26 @@ El archivo json un formato parecido a este
 "upperRangePosition":50,  
 "lowerRangePosition":0  
 }`
+
+### Comentarios
+Los campos que pueden ser de interés para nuestra api son: 
+{
+        "thumbnail":"https://img3.idealista.com/blur/WEB_LISTING/0/id.pro.es.image.master/08/1e/f4/787492810.jpg",
+        "price":2310.0,
+        "propertyType":"flat",
+        "operation":"rent",
+        "size":65.0,
+        "rooms":2,
+        "bathrooms":1,
+        "address":"barrio La Dreta de l'Eixample",
+        "province":"Barcelona",
+        "municipality":"Barcelona",
+        "district":"Eixample",
+        "latitude":41.3904837,
+        "longitude":2.1658892,
+        "url":"https://www.idealista.com/inmueble/90297483/",
+ 
+        "suggestedTexts":{
+        "subtitle":"La Dreta de l'Eixample, Barcelona",
+        "title":"Piso"
+    }
