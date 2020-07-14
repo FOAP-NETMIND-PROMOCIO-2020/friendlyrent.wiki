@@ -57,8 +57,8 @@ El archivo json un formato parecido a este
 }`
 
 ### Comentarios
-Los campos que pueden ser de interés para nuestra api son: 
-{
+Los campos que pueden ser de interés para nuestra api son:  
+`{
         "thumbnail":"https://img3.idealista.com/blur/WEB_LISTING/0/id.pro.es.image.master/08/1e/f4/787492810.jpg",
         "price":2310.0,
         "propertyType":"flat",
@@ -73,8 +73,5 @@ Los campos que pueden ser de interés para nuestra api son:
         "latitude":41.3904837,
         "longitude":2.1658892,
         "url":"https://www.idealista.com/inmueble/90297483/",
- 
-        "suggestedTexts":{
-        "subtitle":"La Dreta de l'Eixample, Barcelona",
-        "title":"Piso"
-    }
+
+    }´
