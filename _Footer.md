@@ -1,5 +1,5 @@
 Apartment
-
+````
 const express = require('express');
 const mongoose = require('mongoose');
 
@@ -33,3 +33,4 @@ mongoose
   .catch(err => {
     console.log('Error al conectar a la base de datos:', err);
   });
+````
