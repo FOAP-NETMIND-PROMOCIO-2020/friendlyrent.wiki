@@ -24,6 +24,3 @@ apartments: titulo, descripción, fotos, comentarios, precio, localización, ba�
 users: email, nombre, comentarios.
 bookings: idApartment, precio, duración, fecha inicio, fecha final.
 
-![intro](https://user-images.githubusercontent.com/3286458/90482491-99509c00-e133-11ea-8fff-db79340ad4d6.png)
-
-
