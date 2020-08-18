@@ -1,4 +1,4 @@
-# Esquema de la aplicación
+## Esquema de la aplicación
 
 La aplicación facilita la interacción entre propietarios y usuarios de apartamentos. Da servicio diferencial a los dos perfiles básicos operativos, además del propio de administrador.,
 
