@@ -22,3 +22,4 @@ La base de datos se compone de las siguientes colecciones:
 apartments: titulo, descripción, fotos, comentarios, precio, localización, baños, habitaciones, servicios.
 users: email, nombre, comentarios.
 bookings: idApartment, precio, duración, fecha inicio, fecha final.
+
