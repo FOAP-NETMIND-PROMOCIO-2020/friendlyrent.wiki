@@ -6,16 +6,16 @@ Este esquema plasma la interacción de las tablas/colecciones donde se almacenan
 
 ### Funcionalidades del propietario:
 
-creación de apartamento nuevo.
-añadir comentarios del apartamento.
-añadir fotos descriptivas de las habitaciones.
+* creación de apartamento nuevo.
+* añadir comentarios del apartamento.
+* añadir fotos descriptivas de las habitaciones.
 
 ### Funcionalidades del usuario:
 
-búsqueda de apartamentos según población, ciudad, coste alquiler y/o habitaciones.
-ver detalle de apartamento.
-dejar reseñas sobre un alquiler.
-obtener valoraciones de propietarios del apartamento.
+* búsqueda de apartamentos según población, ciudad, coste alquiler y/o habitaciones.
+* ver detalle de apartamento.
+* dejar reseñas sobre un alquiler.
+* obtener valoraciones de propietarios del apartamento.
 ...
 
 ### La base de datos se compone de las siguientes colecciones:
