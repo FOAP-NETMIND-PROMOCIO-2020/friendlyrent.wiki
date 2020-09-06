@@ -1,7 +1,7 @@
 Welcome to the friendlyrent wiki!
 
 ### ¿Cómo crear una nueva página de la Wiki? ¿Cómo subir una imagen a la Wiki?
-Me comenta Jose que se ha grabado sin auido! No me he dado cuenta, y yo hablando. 
+Me comenta Jose que se ha grabado sin audio! No me he dado cuenta, y yo hablando. 
 La idea es
 
 1. Crear una nueva Issue (tranquilos, no va a crear nada nuevo)
